@@ -1,5 +1,6 @@
 package com.plazoleta.common.security;
 
+import com.plazoleta.common.constants.SecurityConstants;
 import com.plazoleta.common.properties.JwtSecurityProperties;
 import io.jsonwebtoken.Claims;
 import jakarta.servlet.FilterChain;
@@ -74,6 +75,6 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
     }
 
     private String buildRoleAuthority(final String role) {
-        return role.startsWith("ROLE_") ? role : "ROLE_" + role;
+        return role.startsWith(SecurityConstants.ROLE_PREFIX) ? role : SecurityConstants.ROLE_PREFIX + role;
     }
 }

@@ -21,6 +21,7 @@ Este repositorio implementa la libreria compartida `plazoleta-common-lib`. Su ob
 - Usar Lombok donde reduzca boilerplate sin ocultar logica importante.
 - No crear clases o utilidades no aprobadas si la necesidad no esta clara.
 - Mantener el proyecto limpio de hallazgos de SonarLint antes de cerrar cada paso.
+- Mientras no exista SonarQube o SonarCloud configurado, validar calidad con criterio equivalente a SonarLint mediante build, test, cobertura y revisión estática local.
 - No dejar archivos `package-info.java` si generan alertas o ruido en las herramientas de calidad.
 
 ## Alcance
